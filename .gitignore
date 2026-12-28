@@ -1,0 +1,99 @@
+
+# ==========================================
+# RUST / CARGO
+# ==========================================
+
+# Build artifacts
+/target/
+**/target/
+
+# Cargo generated files
+Cargo.lock
+
+# Keep Cargo.lock for applications and binaries.
+# Uncomment the following line if this is an application:
+# !Cargo.lock
+
+# Rust compiler outputs
+*.rs.bk
+*.rlib
+*.rmeta
+*.d
+
+# ==========================================
+# IDE / EDITORS
+# ==========================================
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+
+# Linux
+*~
+.nfs*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# ENVIRONMENT / SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# ==========================================
+# LOGS / TEMPORARY FILES
+# ==========================================
+
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# ==========================================
+# TEST / COVERAGE
+# ==========================================
+
+/coverage/
+lcov.info
+*.profraw
+*.profdata
+
+# ==========================================
+# DOCUMENTATION / GENERATED OUTPUT
+# ==========================================
+
+/doc/
+rustdoc/
