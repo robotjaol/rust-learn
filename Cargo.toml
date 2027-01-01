@@ -1,0 +1,19 @@
+[package]
+name = "robotics-lab"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+burn = "0.22.1"
+eframe = "0.38.1"
+egui = "0.38.1"
+factrs = "0.3.0"
+faer = "0.24.4"
+nalgebra = "0.35.0"
+parry2d = "0.31.1"
+parry3d = "0.31.1"
+petgraph = "0.8.3"
+rand = "0.10.5"
+rand_distr = "0.6.0"
+rapier2d = "0.36.1"
+rapier3d = "0.36.1"
